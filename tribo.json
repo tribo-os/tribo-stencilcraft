@@ -1,0 +1,20 @@
+{
+  "nome": "Tribo StencilCraft",
+  "versao": "0.1.0",
+  "categoria": "Criação",
+  "descricao": "Design de estêncil e preparação para corte em WebAssembly (Canvas), integrada ao Saci.",
+  "licenca": "MIT OR Apache-2.0",
+  "schema": 1,
+  "uuid": "d00685ff-5d3f-5ec8-9a7f-5cfe07d7ed02",
+  "id": "tribo-os--d00685ff5d3f5ec89a7f5cfe07d7ed02",
+  "icone": "icon.svg",
+  "entrada": "index.html",
+  "tipo": "web",
+  "modulo": null,
+  "servicos": [],
+  "dependencias": [],
+  "permissoes": [],
+  "mimeTypes": [
+    "image/svg+xml"
+  ]
+}
